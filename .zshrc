@@ -95,13 +95,3 @@ source /usr/share/fzf/completion.zsh
 # python --------------------------------
 alias pyeng='source ~/venvs/pyeng/bin/activate'
 
-# >>> juliaup initialize >>>
-
-# !! Contents within this block are managed by juliaup !!
-
-path=("${HOME}/.juliaup/bin" $path)
-export PATH
-# Tab completion for juliaup and julia channel selection
-[ -f "${HOME}/.julia/juliaup/completions/zsh.zsh" ] && source "${HOME}/.julia/juliaup/completions/zsh.zsh"
-
-# <<< juliaup initialize <<<
