@@ -97,3 +97,13 @@ window#waybar {
   margin-right: 4px;
 }
 
+#custom-ws1,
+#custom-ws2,
+#custom-ws3,
+#custom-ws4,
+#custom-ws5 {
+    min-width: 22px;
+    padding: 0 4px;
+    margin: 0 1px;
+    /* font-weight: bold; */
+}

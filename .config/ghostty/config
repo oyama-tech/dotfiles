@@ -58,13 +58,48 @@ font-family = "JetBrainsMono NF"
 font-size = 10
 # theme = Atom
 # theme = Citruszest
-theme = Aura
 
-# background-opacity = 0.95
+# theme = Carbonfox
+# # background = 1b1a24
+# # background = 1a1b2d  # like - Tokyo Night
+# # background = 1a1a28  # between #1 & #2
+# background = 15141b
+# selection-background = 3b3556
+# selection-foreground = cdd6f4
+# cursor-color = c792ea
+
+theme = Aura
+# theme = "GitHub Dark Default"
+# theme = "Night Lion V1"
+# theme = "GitHub Dark"
+# theme = "Banana Blueberry"
+
+background-opacity = 0.95
 # theme = Catppuccin Frappe
 # window-padding-x = 8
 # window-padding-y = 8
 
+# mouse scroll
+# mouse-scroll-multiplier = discrete:3
+
 command = /usr/bin/zsh -l
 shell-integration = zsh
 term = xterm-256color
+
+############################################
+#
+#  KEY BINDING
+#
+############################################
+
+# Split
+
+keybind = ctrl+shift+o=new_split:right
+keybind = ctrl+shift+e=new_split:down
+
+# Move between panes
+
+keybind = ctrl+shift+h=goto_split:left
+keybind = ctrl+shift+j=goto_split:down
+keybind = ctrl+shift+k=goto_split:up
+keybind = ctrl+shift+l=goto_split:right

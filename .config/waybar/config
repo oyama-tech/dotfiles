@@ -1,11 +1,15 @@
 {
-  "output": ["HDMI-A-1"],
+  "output": ["ViewSonic Corporation VX3268-2KPC W5K203600240"],
 
   "layer": "top",
   "position": "top",
 
   "modules-left": [
-    "hyprland/workspaces",
+    "custom/ws1",
+    "custom/ws2",
+    "custom/ws3",
+    "custom/ws4",
+    "custom/ws5",
     "custom/terminal",
     "custom/files",
     "custom/browser",
@@ -20,19 +24,45 @@
   "modules-right": [
     "mpris",
     "network",
+    "bluetooth",
     "pulseaudio",
     "tray",
-    "input-method",
     "custom/power"
   ],
 
-  "hyprland/workspaces": {
-    "disable-scroll": true,
-    "all-outputs": false,
-    "format": "{name}",
-    "persistent-workspaces": {
-      "*": [1, 2, 3, 4, 5]
-    }
+  "custom/ws1": {
+      "exec": "~/.config/waybar/scripts/workspace.sh 1",
+      "interval": 1,
+      "tooltip": false,
+      "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"1\" })'"
+  },
+
+  "custom/ws2": {
+      "exec": "~/.config/waybar/scripts/workspace.sh 2",
+      "interval": 1,
+      "tooltip": false,
+      "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"2\" })'"
+  },
+
+  "custom/ws3": {
+      "exec": "~/.config/waybar/scripts/workspace.sh 3",
+      "interval": 1,
+      "tooltip": false,
+      "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"3\" })'"
+  },
+
+  "custom/ws4": {
+      "exec": "~/.config/waybar/scripts/workspace.sh 4",
+      "interval": 1,
+      "tooltip": false,
+      "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"4\" })'"
+  },
+
+  "custom/ws5": {
+      "exec": "~/.config/waybar/scripts/workspace.sh 5",
+      "interval": 1,
+      "tooltip": false,
+      "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"5\" })'"
   },
 
   "custom/browser": {
@@ -64,6 +94,15 @@
     "tooltip-format": "<big>{:%Y-%m-%d}</big>\n<tt>{calendar}</tt>"
   },
 
+  "bluetooth": {
+    "format": "",
+    "format-connected": " {num_connections}",
+    "format-disabled": "󰂲",
+    "tooltip-format": "Bluetooth",
+    "tooltip-format-connected": "{device_alias}",
+    "on-click": "blueman-manager"
+  },
+
   "pulseaudio": {
     "format": "{icon} {volume}%",
     "format-muted": "󰝟 muted",
@@ -74,6 +113,11 @@
     },
     "on-click": "pavucontrol",
     "scroll-step": 2
+  },
+
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8
   },
 
   "network": {
@@ -95,24 +139,9 @@
     "max-length": 40
   },
 
-  "input-method": {
-    "format": "{icon} {name}",
-    "format-icons": {
-      "en": "A",
-      "jp": "あ",
-      "mozc": "あ",
-      "default": "⌨"
-    },
-    "tooltip": true,
-    "tooltip-format": "Input Method: {name}",
-    "on-click": "fcitx5-configtool"
-  },
-
   "custom/power": {
     "format": "⏻",
     "tooltip": false,
     "on-click": "~/.config/waybar/scripts/powermenu.sh"
   }
-
 }
-
